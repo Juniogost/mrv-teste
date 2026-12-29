@@ -281,7 +281,7 @@
     <h1 class="display">Um endereço<br><em>épico</em>.</h1>
     <p class="lead">Três torres, apartamentos de dois quartos e um novo jeito de chegar em casa. Percorra a fachada pavimento por pavimento, entre na planta e veja os ambientes.</p>
     <div class="hero-meta">
-      <div>Torres<b>3 torres · 9 pavimentos</b></div>
+      <div>Torres<b>3 torres · 9 a 10 pavimentos</b></div>
       <div>Tipologia<b>2 quartos · 40,36 a 46,86 m²</b></div>
       <div>Vagas<b>1 por apartamento</b></div>
     </div>
@@ -319,7 +319,7 @@
     <div class="floorlist reveal">
       <h3>Pavimentos</h3>
       <div id="floorbtns"></div>
-      <p class="caption" style="margin-top:16px">Leitura dos pavimentos a partir da perspectiva oficial. Disponibilidade e valores sob consulta.</p>
+      <p class="caption" style="margin-top:16px">Térreo com apartamentos (4 a 5 unidades) e torres de 9 a 10 pavimentos, conforme a tabela de referência 26/10/2026. Leitura dos pavimentos a partir da perspectiva oficial; disponibilidade e valores sob consulta.</p>
     </div>
   </div>
 </section>
@@ -395,7 +395,7 @@
   <div>
     <h4>O empreendimento</h4>
     <p>ÉPIC · Jardim Europa II Etapa, Anápolis/GO.</p>
-    <p>3 torres · 9 pavimentos · apartamentos de 2 quartos, com opção de suíte e varanda.</p>
+    <p>3 torres · térreo com apartamentos e 9 a 10 pavimentos · apartamentos de 2 quartos, com opção de suíte e varanda.</p>
   </div>
   <div>
     <h4>Imagens</h4>
@@ -482,15 +482,16 @@ addEventListener('scroll', () => {
 
 /* ---------------- floors ---------------- */
 const FLOORS = [
-  { f: 9, n: 13, a: [40.36, 42.90] },
-  { f: 8, n: 11, a: [40.36, 42.90] },
-  { f: 7, n: 12, a: [40.36, 42.90] },
-  { f: 6, n: 8,  a: [40.36, 40.36] },
-  { f: 5, n: 12, a: [40.36, 42.90] },
-  { f: 4, n: 9,  a: [40.36, 42.90] },
-  { f: 3, n: 14, a: [40.36, 42.90] },
-  { f: 2, n: 16, a: [40.36, 42.90] },
-  { f: 1, n: 35, a: [40.36, 46.86] }
+  { f: 10, n: 8,  a: [40.36, 40.36] },
+  { f: 9,  n: 13, a: [40.36, 42.90] },
+  { f: 8,  n: 11, a: [40.36, 42.90] },
+  { f: 7,  n: 12, a: [40.36, 42.90] },
+  { f: 6,  n: 8,  a: [40.36, 40.36] },
+  { f: 5,  n: 12, a: [40.36, 42.90] },
+  { f: 4,  n: 9,  a: [40.36, 42.90] },
+  { f: 3,  n: 14, a: [40.36, 42.90] },
+  { f: 2,  n: 16, a: [40.36, 42.90] },
+  { f: 1,  n: 14, a: [40.36, 42.90] }
 ];
 const bands = $('#bands');
 const floorcard = $('#floorcard');
@@ -504,8 +505,8 @@ function areaText(a) {
 FLOORS.forEach((fl, i) => {
   const b = document.createElement('button');
   b.className = 'band';
-  b.style.top = (4.9 + i * 10.56) + '%';
-  b.style.height = '8.0%';
+  b.style.top = (5.2 + i * 9.42) + '%';
+  b.style.height = '7.3%';
   b.dataset.floor = fl.f;
   b.setAttribute('aria-label', `Pavimento ${fl.f}`);
   b.innerHTML = `<span>${fl.f}º</span>`;
